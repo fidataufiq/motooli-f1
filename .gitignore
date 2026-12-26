@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# local env files (WAJIB)
+.env
+.env*.local
+.env.local
+
+# vercel
+.vercel
+
+# personal backup exports
+*.csv
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
